@@ -1,0 +1,26 @@
+[0.397s] Invoking command in '/home/henry/2d_slam/src/my_package': PYTHONPATH=/home/henry/2d_slam/build/my_package/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/henry/2d_slam/install/my_package/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_package build --build-base /home/henry/2d_slam/build/my_package/build install --record /home/henry/2d_slam/build/my_package/install.log --single-version-externally-managed install_data
+[0.545s] running egg_info
+[0.545s] writing ../../build/my_package/my_package.egg-info/PKG-INFO
+[0.546s] writing dependency_links to ../../build/my_package/my_package.egg-info/dependency_links.txt
+[0.546s] writing entry points to ../../build/my_package/my_package.egg-info/entry_points.txt
+[0.546s] writing requirements to ../../build/my_package/my_package.egg-info/requires.txt
+[0.546s] writing top-level names to ../../build/my_package/my_package.egg-info/top_level.txt
+[0.548s] reading manifest file '../../build/my_package/my_package.egg-info/SOURCES.txt'
+[0.549s] adding license file 'LICENSE'
+[0.550s] writing manifest file '../../build/my_package/my_package.egg-info/SOURCES.txt'
+[0.550s] running build
+[0.550s] running build_py
+[0.550s] copying my_package/scan_retimer.py -> /home/henry/2d_slam/build/my_package/build/lib/my_package
+[0.550s] running install
+[0.550s] running install_lib
+[0.551s] copying /home/henry/2d_slam/build/my_package/build/lib/my_package/scan_retimer.py -> /home/henry/2d_slam/install/my_package/lib/python3.10/site-packages/my_package
+[0.552s] byte-compiling /home/henry/2d_slam/install/my_package/lib/python3.10/site-packages/my_package/scan_retimer.py to scan_retimer.cpython-310.pyc
+[0.552s] running install_data
+[0.552s] running install_egg_info
+[0.553s] removing '/home/henry/2d_slam/install/my_package/lib/python3.10/site-packages/my_package-0.0.0-py3.10.egg-info' (and everything under it)
+[0.553s] Copying ../../build/my_package/my_package.egg-info to /home/henry/2d_slam/install/my_package/lib/python3.10/site-packages/my_package-0.0.0-py3.10.egg-info
+[0.554s] running install_scripts
+[0.567s] Installing my_node script to /home/henry/2d_slam/install/my_package/lib/my_package
+[0.567s] Installing scan_retimer script to /home/henry/2d_slam/install/my_package/lib/my_package
+[0.567s] writing list of installed files to '/home/henry/2d_slam/build/my_package/install.log'
+[0.583s] Invoked command in '/home/henry/2d_slam/src/my_package' returned '0': PYTHONPATH=/home/henry/2d_slam/build/my_package/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/henry/2d_slam/install/my_package/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_package build --build-base /home/henry/2d_slam/build/my_package/build install --record /home/henry/2d_slam/build/my_package/install.log --single-version-externally-managed install_data

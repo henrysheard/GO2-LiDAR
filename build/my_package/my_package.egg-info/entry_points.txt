@@ -1,0 +1,5 @@
+[console_scripts]
+clock_publisher = my_package.clock_publisher:main
+odom = my_package.odom:main
+scan_retimer = my_package.scan_retimer:main
+
